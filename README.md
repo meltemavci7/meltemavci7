@@ -9,10 +9,10 @@ I'm a final-year engineering student interested in building practical, technolog
 
 | Project | Overview | Status |
 | --- | --- | --- |
-| **AgroDecision** | Agricultural decision support and irrigation optimization using TOPSIS and linear programming. Includes weather integration, scenario analysis and an interactive dashboard. | Academic prototype |
+| **[AgroDecision](https://github.com/meltemavci7/AgroDecision)** | Agricultural decision support and irrigation optimization using TOPSIS and linear programming. Includes weather integration, scenario analysis and an interactive dashboard. | Academic prototype |
 | **TactileGraph** | An AI-assisted graph navigation platform designed to explore audio and haptic accessibility for STEM learning. | Capstone · In development |
 
-Project source links will be added when the repositories are ready for public release.
+[Explore the AgroDecision source code, screenshots and technical documentation](https://github.com/meltemavci7/AgroDecision). TactileGraph remains in development.
 
 ## Technologies & Tools
 
